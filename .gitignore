@@ -1,0 +1,38 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build/
+*.jks
+*.keystore
+.kotlin/
+.idea/
+*.apk
+*.aab
+
+# Personal data: exports and backups of real receipts
+/receipts_*.csv
+/receipts_*.json
+/receipt-tracker-backup_*.zip
+# Same sheets as design/sheets
+/Image assets/
+# Keys and secrets
+.env*
+*.p12
+*.pem
+google-services.json
+
+# Store logos are trademarks: private use only, the app builds without them
+/app/src/main/res/drawable-nodpi/store_*.webp
+/design/sheets/Stores Icons.jpeg

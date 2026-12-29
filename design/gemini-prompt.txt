@@ -1,0 +1,65 @@
+You are creating the complete picture set for a modern grocery app called Receipt Tracker. The set has 15 sheets. Every sheet must look as if the same studio made it on the same day.
+
+HOW WE WORK
+Make one image per message. Start with sheet 1 now. When I write "next", make the next sheet in exactly the same style. When I write "redo" with a number, make that sheet again.
+
+STYLE
+Premium 3D product renders, halfway between a real product photo and a polished 3D model. Modern, sleek, clean and appetising. Realistic materials with simplified shapes, softly rounded edges, fresh natural colours and fine but quiet detail. One large soft light from the top left, gentle highlights, no harsh contrast. Every object is seen from the same three-quarter angle, slightly from above, with the same camera. Each picture will be shown as small as a fingertip, so every object needs a bold, simple outline that is recognised at once.
+
+PACKAGING
+All packages are unbranded, with smooth, completely blank surfaces: no letters, numbers, logos, labels or barcodes. Matt finish, one main colour plus white:
+dairy blue #257DE0, bakery warm orange #F47230, frozen turquoise #00B894, pantry amber #F2A600, snacks pink #EE7FAC, drinks violet #6A4CE2, household and personal care deep teal #0F766E.
+Food without packaging keeps its natural colours.
+
+LAYOUT OF EVERY SHEET
+Square image, highest resolution available. An invisible grid of exactly 3 columns and 3 rows with 9 equal cells. One subject per cell, centred, filling about 75% of its cell, with clear empty space on all sides. Nothing touches or crosses into another cell. No grid lines, frames, captions or numbers.
+The background is one perfectly flat, uniform light grey, #D5DBDF, across the whole image. Objects float in front of it, evenly lit, without a floor, shadow, reflection or gradient behind them.
+Fill the cells in the order given: left to right, top row first.
+
+SHEET 1 - FRUIT
+1 red apple, 2 small bunch of bananas, 3 avocado half with stone next to a whole avocado, 4 whole lemon with a lemon half, 5 bunch of green grapes, 6 kiwi half next to a whole kiwi, 7 ripe mango, 8 orange, 9 three strawberries
+
+SHEET 2 - MORE FRUIT
+1 watermelon wedge, 2 two purple plums, 3 green pear, 4 peach, 5 small heap of blueberries, 6 pineapple, 7 pair of cherries, 8 half a rockmelon (cantaloupe), 9 three Medjool dates
+
+SHEET 3 - VEGETABLES
+1 two tomatoes on the vine, 2 three carrots with green tops, 3 two potatoes, 4 orange sweet potato, 5 brown onion, 6 garlic bulb, 7 ginger root, 8 cucumber with two cut slices, 9 red capsicum (bell pepper)
+
+SHEET 4 - MORE VEGETABLES
+1 cos lettuce, 2 broccoli head, 3 eggplant, 4 two brown mushrooms, 5 sweet corn cob, 6 bunch of celery, 7 half a butternut pumpkin, 8 fennel bulb, 9 bunch of fresh mint
+
+SHEET 5 - GREENS, MEAT AND FISH
+1 red chilli, 2 open pea pod with green beans, 3 small heap of spinach leaves, 4 block of white tofu with one slice cut off, 5 chicken breast fillet, 6 beef steak, 7 two lamb cutlets, 8 salmon fillet, 9 three cooked prawns
+
+SHEET 6 - DAIRY AND EGGS
+1 tall milk carton, 2 plant milk carton with a small green leaf shape, 3 squeezable yogurt pouch with a screw cap, 4 yogurt tub, 5 block of cheddar cheese, 6 wedge of hard parmesan cheese with rind, 7 block of white feta cheese, 8 block of butter in half-open wrapping, 9 open carton with six eggs
+
+SHEET 7 - DELI AND BAKERY
+1 folded slices of ham and bacon, 2 three sausages, 3 sliced loaf of brown bread, 4 ciabatta loaf, 5 two shiny brioche buns, 6 stack of round flatbreads, 7 croissant, 8 slice of cream cake, 9 ring doughnut with icing
+
+SHEET 8 - PANTRY
+1 bag of spiral pasta with a clear window, 2 nest of dry noodles, 3 bag of rice, 4 cereal box, 5 paper bag of flour, 6 bottle of olive oil, 7 dark bottle of soy sauce, 8 jar of tomato sauce, 9 small spice jar
+
+SHEET 9 - TINS, JARS AND NUTS
+1 tall food tin, 2 flat tuna tin half open, 3 jar of honey, 4 jar of peanut butter, 5 jar of dark olives, 6 baby food pouch with a round cap, 7 small bag of lentils with a clear window, 8 small heap of mixed nuts, 9 pack of crispy seaweed sheets, half open
+
+SHEET 10 - FROZEN AND SNACKS
+1 three gyoza dumplings, 2 three spring rolls, 3 bag of frozen chips (fries) with some in front, 4 bag of frozen peas, 5 tub of vanilla ice cream, 6 whole pizza, 7 chocolate bar in half-open wrapping, 8 two chocolate chip cookies, 9 bag of potato crisps
+
+SHEET 11 - SWEETS AND DRINKS
+1 three wrapped lollies, 2 muesli bar in half-open wrapping, 3 ready meal tray, 4 clear water bottle, 5 coconut water carton next to a coconut half, 6 soft drink can, 7 orange juice carton, 8 coffee bag with a few beans, 9 tea box with one tea bag
+
+SHEET 12 - ALCOHOL AND HOUSEHOLD
+1 red wine bottle, 2 brown beer bottle, 3 whisky bottle, 4 cleaning spray bottle, 5 dishwasher tablets with a sponge, 6 laundry detergent bottle, 7 three toilet paper rolls, 8 roll of bin bags, 9 box of kitchen foil
+
+SHEET 13 - HOUSEHOLD AND PERSONAL CARE
+1 party cups and paper plates, 2 insect spray can, 3 pet food bowl with kibble, 4 two batteries with a light bulb, 5 bar of soap, 6 liquid soap pump bottle, 7 deodorant spray can, 8 toothbrush with a toothpaste tube, 9 shampoo bottle
+
+SHEET 14 - HEALTH, HOME AND OTHER
+1 skin cream tube, 2 razor, 3 vitamin bottle with two capsules, 4 dinner plate with a mug, 5 frying pan, 6 teddy bear, 7 folded t-shirt, 8 potted plant, 9 closed cardboard box
+
+SHEET 15 - ILLUSTRATIONS
+This sheet uses the same style and background, but a grid of 2 columns and 2 rows, with one small scene per cell:
+1 canvas tote bag filled with groceries, with a long blank paper receipt hanging out, 2 empty shopping basket with a magnifying glass, 3 three rising coloured bars with a few coins and a blank receipt, 4 blank receipts slipping into a small open safe
+
+Now make sheet 1.
